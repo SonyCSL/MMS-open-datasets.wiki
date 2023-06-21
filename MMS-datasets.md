@@ -1,4 +1,4 @@
-# MMS （Metadiversity Management System）
+# MMS （Metadiversity Management System） Open Datasets
 
 ## Contents
 
@@ -15,7 +15,7 @@ This dataset is basically the [GloBI](https://github.com/globalbioticinteraction
 ***
 
 
-## ダウンロード
+## Download
 
 s3://github-globi/interaction_with_centrality.tsv
 
