@@ -3,9 +3,9 @@
 ## Contents
 (English translation TBD)
 
-このページは、Funabashi, et al.[1]の論文で使用されたデータの公開を目的としています。
+This github page is to provide an public access to the dataset used in Funabashi, et al.[1].
 
-このデータは、[GloBI](https://github.com/globalbioticinteractions/globalbioticinteractions/wiki)プロジェクトの提供する生態系相互作用ネットワークデータベースに対し、媒介中心性、Pagerankといった中心性指標を計算し追加したデータセットとなっています。
+This dataset is basically the [GloBI](https://github.com/globalbioticinteractions/globalbioticinteractions/wiki) biotic interaction (netweork) data but enriched with calculated centrality indices such as 'betweenness centrality' and 'Page Rank'.
 
 <br>
 <br>
@@ -17,9 +17,8 @@
 
 
 ## ダウンロード
-（Under construction）
 
-https://github-test-aria.s3.ap-northeast-1.amazonaws.com/sample.txt
+s3://github-globi/interaction_with_centrality.tsv
 
 <br>
 <br>
