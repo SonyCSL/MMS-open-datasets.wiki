@@ -1,7 +1,6 @@
 # MMS （Metadiversity Management System）
 
 ## Contents
-(English translation TBD)
 
 This github page is to provide an public access to the dataset used in Funabashi, et al.[1].
 
