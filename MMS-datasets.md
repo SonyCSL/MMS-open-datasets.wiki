@@ -2,9 +2,9 @@
 
 ## Contents
 
-This github page is to provide an public access to the dataset used in Funabashi, et al.[1].
+This page is prepared in order to provide a public access to the dataset used in the referenced paper(Funabashi, et al.[1]).
 
-This dataset is basically the [GloBI](https://github.com/globalbioticinteractions/globalbioticinteractions/wiki) biotic interaction dataset but enriched with calculated centrality indices such as 'betweenness centrality' and 'Page Rank'.
+This dataset, as a whole, is founded on [GloBI](https://github.com/globalbioticinteractions/globalbioticinteractions/wiki) GLobal Biotic Interaction dataset but enriched with calculated centrality indices such as 'betweenness centrality' and 'Page Rank'.
 
 <br>
 <br>
