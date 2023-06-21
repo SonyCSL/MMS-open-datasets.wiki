@@ -4,7 +4,7 @@
 
 This github page is to provide an public access to the dataset used in Funabashi, et al.[1].
 
-This dataset is basically the [GloBI](https://github.com/globalbioticinteractions/globalbioticinteractions/wiki) biotic interaction (netweork) data but enriched with calculated centrality indices such as 'betweenness centrality' and 'Page Rank'.
+This dataset is basically the [GloBI](https://github.com/globalbioticinteractions/globalbioticinteractions/wiki) biotic interaction dataset but enriched with calculated centrality indices such as 'betweenness centrality' and 'Page Rank'.
 
 <br>
 <br>
