@@ -17,7 +17,7 @@ This dataset is basically the [GloBI](https://github.com/globalbioticinteraction
 
 ## Download
 
-s3://github-globi/interaction_with_centrality.tsv
+https://github-globi.s3.ap-northeast-1.amazonaws.com/interaction_with_centrality.tsv
 
 <br>
 <br>
