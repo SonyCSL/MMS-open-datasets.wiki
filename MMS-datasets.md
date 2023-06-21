@@ -10,7 +10,6 @@ This dataset is basically the [GloBI](https://github.com/globalbioticinteraction
 <br>
 <br>
 <br>
-<br>
 
 ***
 
@@ -23,14 +22,12 @@ https://github-globi.s3.ap-northeast-1.amazonaws.com/interaction_with_centrality
 <br>
 <br>
 <br>
-<br>
 
 
 ## Support and Community
 For any further support please do not hesitate to contact us via below email.
 
 syneco-comm@csl.sony.co.jp
-<br>
 <br>
 <br>
 <br>
