@@ -7,15 +7,15 @@ This page is prepared in order to provide public access to the dataset used in t
 
 This dataset, as a whole, is founded on [GloBI](https://github.com/globalbioticinteractions/globalbioticinteractions/wiki) GLobal Biotic Interaction[2] dataset but enriched with calculated centrality indices such as `betweenness centrality` and `PageRank`.
 
-今回用いたデータは2023/6/14に以下`interactions.tsv.gz`の`stable`より取得したデータをベースとして用いた.  
+The dataset here is based on the downloaded data of `stable` from `interactions.tsv.gz` on 14/6/2023 from GloBI's link below.
 https://www.globalbioticinteractions.org/data
+Using the above `interactions.tsv` file the centralieis were calculated as follows<br>
+1. Capitalize `Source/TargetTaxonName`, and set it as `Node`. (dealt with undirected and unweighted graph)
+2. For record that has `No name` or `Null` in `TaxonName`, as its calculated centralities largely unstable, input zeros instead.  
+3. `betweenness centrality` is calculated based on the approximate algorythm[3] The codes are also publicly available[4]  
+4. `PageRank` is calculated with Python library `NetworkX` [PageRank](https://networkx.org/documentation/networkx-2.6.2/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html#networkx.algorithms.link_analysis.pagerank_alg.pagerank) algorythms.
 
-上記`interactions.tsv`ファイルを用いて，中心性は以下のように算出した。<br>
-`Source/TargetTaxonName`をCapitalizeし，`Node`として設定, 無向/重み無しグラフとして扱う.  
-`TaxonName`が`No name` or `Null`なレコードについては中心性解析結果が非常に大きく出てしまうので，今回は結果を0とした.  
-`betweenness centrality`はこちらの論文[3]の近似アルゴリズムを用いて計算した. コードもこちらで公開されている.[4]  
-`PageRank`はPythonのライブラリ`NetworkX`の[PageRank](https://networkx.org/documentation/networkx-2.6.2/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html#networkx.algorithms.link_analysis.pagerank_alg.pagerank)アルゴリズムを用いて計算した。  
-計算に用いたコンパイラ、モジュールのバージョンは以下の通り. 
+The compiler and module version used in the calculation is as follows: 
 ```  
 g++ : MinGW.org GCC Build-2 9.2.0
 Python : 3.8.10
