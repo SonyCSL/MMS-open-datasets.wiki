@@ -9,11 +9,11 @@ This dataset, as a whole, is founded on [GloBI](https://github.com/globalbiotici
 
 The dataset here is based on the downloaded data of `stable` from `interactions.tsv.gz` on 14/6/2023 from GloBI's link below.
 https://www.globalbioticinteractions.org/data
-Using the above `interactions.tsv` file the centralieis were calculated as follows<br>
+Using the above `interactions.tsv` file the centralities were calculated as follows<br>
 1. Capitalize `Source/TargetTaxonName`, and set it as `Node`. (dealt with undirected and unweighted graph)
-2. For record that has `No name` or `Null` in `TaxonName`, as its calculated centralities largely unstable, input zeros instead.  
+2. For records that have `No name` or `Null` in `TaxonName`, as its calculated centralities are largely unstable, input zeros instead.  
 3. `betweenness centrality` is calculated based on the approximate algorythm[3] The codes are also publicly available[4]  
-4. `PageRank` is calculated with Python library `NetworkX` [PageRank](https://networkx.org/documentation/networkx-2.6.2/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html#networkx.algorithms.link_analysis.pagerank_alg.pagerank) algorythms.
+4. `PageRank` is calculated with Python library `NetworkX` [PageRank](https://networkx.org/documentation/networkx-2.6.2/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html#networkx.algorithms.link_analysis.pagerank_alg.pagerank) algorithms.
 
 The compiler and module version used in the calculation is as follows: 
 ```  
