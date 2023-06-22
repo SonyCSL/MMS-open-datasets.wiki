@@ -10,7 +10,7 @@ We will publicly distribute datasets used for MMS (Metadiversity Management Syst
 
 | Data          | Explanation |
 | ------------- | ------------- |
-| GloBI with centrality  | GloBI open dataset enriched with centrality indices  |
+| [GloBI with centrality](https://github.com/SonyCSL/MMS-open-datasets/wiki/MMS-Open-Datasets) | GloBI open dataset enriched with centrality indices  |
 
 <br>
 <br>
