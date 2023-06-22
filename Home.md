@@ -1,6 +1,6 @@
 Welcome to the MMS-open-datasets Home!
 
-We will publicly distribute datasets used for MMS (Metadiversity Management System) as a open data.
+We(Sony Computer Science Laboratories, inc. Synecoculture Program team), publicly distribute datasets used for MMS (Metadiversity Management System) as a open data.
 
 <br>
 <br>
