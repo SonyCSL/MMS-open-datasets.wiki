@@ -5,6 +5,7 @@ We will publicly distribute datasets used for MMS (Metadiversity Management Syst
 <br>
 <br>
 ***
+## Navigation to Datasets
 
 | Data          | Explanation |
 | ------------- | ------------- |
@@ -14,7 +15,8 @@ We will publicly distribute datasets used for MMS (Metadiversity Management Syst
 <br>
 
 ***
+## Links
 
-[Sony CSL](https://www.sonycsl.co.jp/))
-[Synecoculture](https://www.sony.com/en/SonyInfo/sony_ai/synecoculture.html)
-[Synecoculture News](https://www.sonycsl.co.jp/tag/synecoculture/)
+[Sony CSL](https://www.sonycsl.co.jp/))<br>
+[Synecoculture](https://www.sony.com/en/SonyInfo/sony_ai/synecoculture.html)<br>
+[Synecoculture News](https://www.sonycsl.co.jp/tag/synecoculture/)<br>
