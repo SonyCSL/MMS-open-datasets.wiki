@@ -8,18 +8,19 @@ This page is prepared in order to provide public access to the dataset used in t
 This dataset, as a whole, is founded on [GloBI](https://github.com/globalbioticinteractions/globalbioticinteractions/wiki) GLobal Biotic Interaction[2] dataset but enriched with calculated centrality indices such as `betweenness centrality` and `PageRank`.
 
 The dataset here is based on the downloaded data of `stable` from `interactions.tsv.gz` on 14/6/2023 from GloBI's link below.
-https://www.globalbioticinteractions.org/data
+https://www.globalbioticinteractions.org/data  
+
 Using the above `interactions.tsv` file the centralities were calculated as follows<br>
 1. Capitalize `Source/TargetTaxonName`, and set it as `Node`. (dealt with undirected and unweighted graph)
-2. For records that have `No name` or `Null` in `TaxonName`, as its calculated centralities are largely unstable, input zeros instead.  
-3. `betweenness centrality` is calculated based on the approximate algorythm[3] The codes are also publicly available[4]  
+2. For records that have `"No name"` or `"Null"` in `TaxonName`, as its calculated centralities are largely unstable, input zeros instead.  
+3. `betweenness centrality` is calculated based on the approximate algorythm[3]. The codes are also publicly available[4]  
 4. `PageRank` is calculated with Python library `NetworkX` [PageRank](https://networkx.org/documentation/networkx-2.6.2/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html#networkx.algorithms.link_analysis.pagerank_alg.pagerank) algorithms.
 
 The compiler and module version used in the calculation is as follows: 
 ```  
-g++ : MinGW.org GCC Build-2 9.2.0
-Python : 3.8.10
-NetworkX : v2.6.3
+g++: MinGW.org GCC Build-2 9.2.0
+Python: 3.8.10
+NetworkX: v2.6.3
 ```
 
 <br>
@@ -45,7 +46,7 @@ This dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/
 
 
 ## Support and Community
-For any further support please do not hesitate to contact us via below email.
+For further support please do not hesitate to contact us via email below.
 
 syneco-comm@csl.sony.co.jp
 <br>
@@ -54,9 +55,9 @@ syneco-comm@csl.sony.co.jp
 <br>
 ## Reference
 
-### GloBI(Portal)
-https://www.globalbioticinteractions.org/
-### ![image](https://github.com/SonyCSL/MMS-open-datasets/assets/119495815/86352675-832b-412a-86f5-8d25be92fb3f)
+### GloBI(Portal)  
+https://www.globalbioticinteractions.org/  
+<img src="https://github.com/SonyCSL/MMS-open-datasets/assets/119495815/86352675-832b-412a-86f5-8d25be92fb3f" width="256">
 
 ### Paper references
 [1]M. Funabashi, T. Minami, Dynamical assessment of aboveground and underground biodiversity with supportive AI
