@@ -7,8 +7,6 @@ This page is prepared in order to provide public access to the dataset used in t
 
 This dataset, as a whole, is founded on [GloBI](https://github.com/globalbioticinteractions/globalbioticinteractions/wiki) GLobal Biotic Interaction[2] dataset but enriched with calculated centrality indices such as `betweenness centrality` and `PageRank`.
 
-![globi_long](https://github.com/SonyCSL/MMS-open-datasets/assets/119495815/f1da56ee-4eee-472e-af57-0a837065c001)
-
 The dataset here is based on the downloaded data of `stable` from `interactions.tsv.gz` on 14/6/2023 from GloBI's link below.
 https://www.globalbioticinteractions.org/data
 Using the above `interactions.tsv` file the centralities were calculated as follows<br>
@@ -58,6 +56,7 @@ syneco-comm@csl.sony.co.jp
 
 ### GloBI(Portal)
 https://www.globalbioticinteractions.org/
+### ![image](https://github.com/SonyCSL/MMS-open-datasets/assets/119495815/86352675-832b-412a-86f5-8d25be92fb3f)
 
 ### Paper references
 [1]M. Funabashi, T. Minami, Dynamical assessment of aboveground and underground biodiversity with supportive AI
