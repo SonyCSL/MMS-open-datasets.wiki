@@ -3,16 +3,19 @@
 ## A global biotic interaction data with two types of centralities.
 This page is prepared in order to provide public access to the dataset used in the referenced paper(Funabashi, et al.[1]).
 
-This dataset, as a whole, is founded on [GloBI](https://github.com/globalbioticinteractions/globalbioticinteractions/wiki) GLobal Biotic Interaction[2] dataset but enriched with calculated centrality indices such as `betweenness centrality` and `PageRank`.
+This dataset is based on open data provided by [GLobal Biotic Interaction](https://www.globalbioticinteractions.org/about)(GloBI) [2].  
+We added two types of centrality indices `betweenness centrality` and `PageRank`.
 
-The dataset here is based on the downloaded data of `stable` from `interactions.tsv.gz` on 14/6/2023 from GloBI's link below.
+The base data is an `interactions.tsv.gz`, `stable` downloaded on 14/6/2023 from the link below.  
 https://www.globalbioticinteractions.org/data  
 
-Using the above `interactions.tsv` file the centralities were calculated as follows<br>
-1. Capitalize `Source/TargetTaxonName`, and set it as `Node`. (dealt with undirected and unweighted graph)
-2. For records that have `"No name"` or `"Null"` in `TaxonName`, as its calculated centralities are largely unstable, input zeros instead.  
-3. `betweenness centrality` is calculated based on the approximate algorythm[3]. The codes are also publicly available[4]  
-4. `PageRank` is calculated with Python library `NetworkX` [PageRank](https://networkx.org/documentation/networkx-2.6.2/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html#networkx.algorithms.link_analysis.pagerank_alg.pagerank) algorithms.
+Using the above `interactions.tsv` the centralities were calculated as follows.  
+1. Capitalize `Source/TargetTaxonName`, and set it as `nodes`. (dealt with undirected and unweighted graph)
+2. We treat the dataset as an unweighted, undirected graph.
+3. If TaxonName is "No name" or "Null", enter zero instead. 
+4. `betweenness centrality` is calculated based on the approximate algorythm[3]. The codes are also publicly available.[4]  
+5. `PageRank` is calculated with Python library `NetworkX` [PageRank](https://networkx.org/documentation/networkx-2.6.2/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html#networkx.algorithms.link_analysis.pagerank_alg.pagerank) algorithms.
+
 
 The compiler and module version used in the calculation is as follows: 
 ```  
@@ -31,21 +34,11 @@ https://github-globi.s3.ap-northeast-1.amazonaws.com/interaction_with_centrality
 ## License
 This dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-
-<br>
-<br>
-<br>
-<br>
-
-
 ## Support and Community
 For further support please do not hesitate to contact us via email below.
 
 syneco-comm@csl.sony.co.jp
-<br>
-<br>
-<br>
-<br>
+
 ## Reference
 
 ### GloBI(Portal)  
