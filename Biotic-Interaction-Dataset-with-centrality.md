@@ -1,8 +1,6 @@
-# MMS （Metadiversity Management System） Open Datasets
+# Contents
 
-## Contents
-
-### A global biotic interaction data with two types of centralities.
+## A global biotic interaction data with two types of centralities.
 This page is prepared in order to provide public access to the dataset used in the referenced paper(Funabashi, et al.[1]).
 
 This dataset, as a whole, is founded on [GloBI](https://github.com/globalbioticinteractions/globalbioticinteractions/wiki) GLobal Biotic Interaction[2] dataset but enriched with calculated centrality indices such as `betweenness centrality` and `PageRank`.
@@ -22,11 +20,6 @@ g++: MinGW.org GCC Build-2 9.2.0
 Python: 3.8.10
 NetworkX: v2.6.3
 ```
-
-<br>
-<br>
-<br>
-<br>
 
 ***
 
