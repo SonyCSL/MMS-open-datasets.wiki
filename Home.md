@@ -8,7 +8,7 @@ We(Sony Computer Science Laboratories, inc. Synecoculture Program team), publicl
 
 | Data          | Explanation |
 | ------------- | ------------- |
-| [Biotic Interaction Dataset with centrality](https://github.com/SonyCSL/MMS-open-datasets/wiki/MMS-Open-Datasets) | [GloBI]() biotic interaction dataset with centrality indices  |
+| [Biotic Interaction Dataset with centrality](https://github.com/SonyCSL/MMS-open-datasets/wiki/MMS-Open-Datasets) | [GloBI](https://www.globalbioticinteractions.org/about) biotic interaction dataset with centrality indices  |
 
 ***
 ## Links
