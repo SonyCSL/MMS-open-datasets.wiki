@@ -21,7 +21,7 @@ We(Sony Computer Science Laboratories, inc. Synecoculture Program team), publicl
 
 [Sony CSL](https://www.sonycsl.co.jp/)<br>
 [Synecoculture](https://www.sonycsl.co.jp/tokyo/407/)<br>
-<p><a href="https://www.sonycsl.co.jp/tokyo/407/" target="_blank">Synecoculture project</a></p>
+<a href="https://www.sonycsl.co.jp/tokyo/407/" target="_blank">Synecoculture project</a>  
 [Synecoculture News](https://www.sonycsl.co.jp/tag/synecoculture/)<br>
 
 <br>
