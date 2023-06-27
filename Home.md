@@ -1,6 +1,6 @@
 Welcome to the MMS-open-datasets Home!
 
-We(Sony Computer Science Laboratories, inc. Synecoculture Program team), publicly distribute datasets used for MMS (Metadiversity Management System) as open data.
+We(Sony Computer Science Laboratories, inc., Synecoculture Program team) publicly distribute datasets used for Metadiversity Management System (MMS) as open datasets.
 
 ***
 
@@ -8,7 +8,7 @@ We(Sony Computer Science Laboratories, inc. Synecoculture Program team), publicl
 
 | Data          | Explanation |
 | ------------- | ------------- |
-| [Biotic Interaction Dataset with centrality](https://github.com/SonyCSL/MMS-open-datasets/wiki/MMS-Open-Datasets) | [GloBI](https://www.globalbioticinteractions.org/about) biotic interaction dataset with centrality indices  |
+| [Biotic Interaction Dataset with centrality](https://github.com/SonyCSL/MMS-open-datasets/wiki/MMS-Open-Datasets) | [GloBI](https://www.globalbioticinteractions.org/about)'s species interaction datasets with centrality indexes.  |
 
 ***
 ## Links
@@ -21,6 +21,6 @@ We(Sony Computer Science Laboratories, inc. Synecoculture Program team), publicl
 
 
 ## Support and Community
-For further support please do not hesitate to contact us via the email below.
+For further support, please do not hesitate to contact us via the email below.
 
 syneco-comm@csl.sony.co.jp
