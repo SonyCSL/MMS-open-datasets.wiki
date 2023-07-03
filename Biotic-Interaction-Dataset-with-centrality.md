@@ -10,14 +10,14 @@ The basic data is `interactions.tsv.gz`, `stable` downloaded on 14/6/2023 from t
 https://www.globalbioticinteractions.org/data  
 
 Using `interactions.tsv` above the centralities were calculated as follows.  
-1. Capitalize `Source/TargetTaxonName`, and set it as `nodes`. (dealt with undirected and unweighted graph)
+1. Capitalize `Source/TargetTaxonName`, and set it as `nodes`.
 2. We treat the dataset as an unweighted, undirected graph.
-3. If TaxonName is "No name" or "Null", enter zero instead. 
-4. `betweenness centrality` is calculated based on the approximate algorythm[3]. The codes are also publicly available.[4]  
+3. If TaxonName is either "No name" or "Null", assign zero instead.
+4. `betweenness centrality` is calculated based on the approximate algorythm[3]. The codes are also publicly available.[4]
 5. `PageRank` is calculated with Python library `NetworkX` [PageRank](https://networkx.org/documentation/networkx-2.6.2/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html#networkx.algorithms.link_analysis.pagerank_alg.pagerank) algorithms.
 
 
-The compiler and module version used in the calculation is as follows: 
+The versions of compiler and module used in the calculation are as follows: 
 ```  
 g++: MinGW.org GCC Build-2 9.2.0
 Python: 3.8.10
