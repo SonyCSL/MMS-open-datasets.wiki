@@ -1,6 +1,6 @@
 Welcome to the MMS-open-datasets Home!
 
-We(Sony Computer Science Laboratories, inc., Synecoculture Program team) are publicly distributing datasets used for Metadiversity Management System (MMS) as open datasets.
+This is a public depository of open datasets used in Metadiversity Management System (MMS) developed by the Synecoculture program at Sony Computer Science Laboratories, inc.
 
 ***
 
@@ -13,14 +13,14 @@ We(Sony Computer Science Laboratories, inc., Synecoculture Program team) are pub
 ***
 ## Links
 
-[Sony CSL](https://www.sonycsl.co.jp/)  
-[Synecoculture](https://www.sonycsl.co.jp/tokyo/407/)  
-[Synecoculture News](https://www.sonycsl.co.jp/tag/synecoculture/)  
+[Sony CSL webpage](https://www.sonycsl.co.jp/)  
+[Synecoculture program at Sony CSL](https://www.sonycsl.co.jp/tokyo/407/)  
+[News of the Synecoculture program](https://www.sonycsl.co.jp/tag/synecoculture/)  
 
 <br>
 
 
 ## Support and Community
-For further support, please do not hesitate to contact us via the email below.
+For further support, please contact us via the email below.
 
 syneco-comm@csl.sony.co.jp
