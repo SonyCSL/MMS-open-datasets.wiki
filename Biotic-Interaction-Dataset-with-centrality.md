@@ -35,7 +35,7 @@ https://github-globi.s3.ap-northeast-1.amazonaws.com/interaction_with_centrality
 This dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Support and Community
-For further support please do not hesitate to contact us via email below.
+For further support, please contact us via the email below.
 
 syneco-comm@csl.sony.co.jp
 
