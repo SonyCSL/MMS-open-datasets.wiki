@@ -29,7 +29,7 @@ NetworkX: v2.6.3
 
 ## Download
 
-https://github-globi.s3.ap-northeast-1.amazonaws.com/interaction_with_centrality.tsv
+https://github-globi.s3.ap-northeast-1.amazonaws.com/interaction_with_centrality.tsv.xz
 
 ## License
 This dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
