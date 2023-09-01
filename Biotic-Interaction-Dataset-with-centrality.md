@@ -43,7 +43,8 @@ syneco-comm@csl.sony.co.jp
 
 ### GloBI(Portal)  
 https://www.globalbioticinteractions.org/  
-<img src="https://github.com/SonyCSL/MMS-open-datasets/assets/119495815/86352675-832b-412a-86f5-8d25be92fb3f" width="256">
+![globi_long](https://github.com/SonyCSL/MMS-open-datasets/assets/119495815/af93d02b-4a34-4458-85be-d07fc9f5be43)
+
 
 ### Paper references
 [1]M. Funabashi, T. Minami, Dynamical assessment of aboveground and underground biodiversity with supportive AI
