@@ -6,14 +6,14 @@ This page is prepared to provide public access to the dataset used in the refere
 This dataset is based on an open data provided by [GLobal Biotic Interaction](https://www.globalbioticinteractions.org/about)(GloBI) [2].  
 We added two types of centrality indices: `betweenness centrality` and `PageRank`.
 
-The basic data is `interactions.tsv.gz　(stable　version)` downloaded on 14/6/2023 from the link below.[3]  
-https://www.globalbioticinteractions.org/data  
+The basic data is `interactions.tsv.gz　(stable　version)`[3] downloaded on 14/6/2023 from the link below.
+https://www.globalbioticinteractions.org/data
 
 Using `interactions.tsv` above the centralities were calculated as follows.  
 1. Capitalize `Source/TargetTaxonName`, and set it as `nodes`.
 2. We treat the dataset as an unweighted, undirected graph.
 3. If TaxonName is either "No name" or "Null", assign zero instead.
-4. `betweenness centrality` is calculated based on the approximate algorythm[4]. The codes are also publicly available.[5]
+4. `betweenness centrality` is calculated based on the approximate algorythm[4]. The codes are also publicly available[5].
 5. `PageRank` is calculated with Python library `NetworkX` [PageRank](https://networkx.org/documentation/networkx-2.6.2/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html#networkx.algorithms.link_analysis.pagerank_alg.pagerank) algorithms.
 
 
