@@ -1,10 +1,11 @@
 # Contents
 
-## A global biotic interaction data with two types of centralities.
-This page is prepared to provide public access to the dataset used in the referenced paper(Funabashi, et al.[1]).
+## A global biotic interaction data with two types of centralities and with before and after correction indices.
+
+(This page is prepared to provide public access to the dataset used in the referenced paper(Funabashi, et al.[1]).)
 
 This dataset is based on an open data provided by [GLobal Biotic Interaction](https://www.globalbioticinteractions.org/about)(GloBI) [2].  
-We added two types of centrality indices: `betweenness centrality` and `PageRank`.
+We added three types of centrality indices: `degree centrality`, `betweenness centrality` and `PageRank`.
 
 The basic data is `interactions.tsv.gz　(stable　version)`[3] downloaded on 14/6/2023 from the link below.
 https://www.globalbioticinteractions.org/data
