@@ -8,10 +8,10 @@ This dataset is based on the open data provided by [GLobal Biotic Interaction](h
 
 * We added three types of centrality indices: `degree centrality`(DC), `betweenness centrality`(BC), and `PageRank`(PR).
 
-The basic data is `interactions.tsv.gz　(stable　version)`[3] downloaded on 14/6/2023 from the link below.
-https://www.globalbioticinteractions.org/data
+> The basic data is `interactions.tsv.gz　(stable　version)`[3] downloaded on 14/6/2023 from the link below.
+> https://www.globalbioticinteractions.org/data
 
-Using `interactions.tsv,` the centrality indices were calculated as follows.  
+> Using `interactions.tsv,` the centrality indices were calculated as follows.  
 1. Capitalize `Source/TargetTaxonName`, and set it as `nodes`.
 2. We treat the dataset as an unweighted, undirected graph.
 3. If TaxonName is either "No name" or "Null", assign zero instead.
@@ -21,7 +21,7 @@ Using `interactions.tsv,` the centrality indices were calculated as follows.
 
 * For the calculation of corrected values of the centralities, we used the method described in ref.[1]. For the nodes in the GloBI dataset with a TaxonRank of "Species," we calculated the theoretical centrality values through the power-law fitting based on the Maximum Likelihood Estimation (MLE) and Kolmogorov-Smirnov (KS) statistic. The corrected centrality values are stored as the new columns labeled "after correction" in the dataset.
 
-The versions of the compiler and Python library are as follows: 
+> The versions of the compiler and Python library are as follows: 
 ```  
 g++: MinGW.org GCC Build-2 9.2.0
 Python: 3.8.10
