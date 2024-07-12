@@ -12,7 +12,7 @@ This dataset is based on the open data provided by [GLobal Biotic Interaction](h
    https://www.globalbioticinteractions.org/data
 
    Using `interactions.tsv`, the centrality indices were calculated as follows.  
-  1. Capitalize `Source/TargetTaxonName`, and set it as `nodes`.
+ 1. Capitalize `Source/TargetTaxonName`, and set it as `nodes`.
    2. We treat the dataset as an unweighted, undirected graph.
    3. If TaxonName is either "No name" or "Null", assign zero instead.
    4. `degree centrality` is calculated with the Python library NetworkX [Degree Centrality](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.centrality.degree_centrality.html) algorithm. 
