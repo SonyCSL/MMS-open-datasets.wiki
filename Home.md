@@ -9,7 +9,7 @@ This is a public depository of open datasets used in Metadiversity Management Sy
 | Dataset          | Explanation |
 | ------------- | ------------- |
 | [Biotic Interaction Dataset with centrality](https://github.com/SonyCSL/MMS-open-datasets/wiki/Biotic-Interaction-Dataset-with-centrality) | [GloBI](https://www.globalbioticinteractions.org/about)'s species interaction datasets with centrality indices.  |
-| [Biotic Interaction Dataset with centrality before and after correction](https://github.com/SonyCSL/MMS-open-datasets/wiki/Biotic-Interaction-dataset-with-centrality-indices-before-and-after-correction) |[GloBI](https://www.globalbioticinteractions.org/about)'s inter-species interaction datasets with centrality indices before and after correction (the correction methodology is explained in the URL ). |
+| [Biotic Interaction Dataset with corrected centrality indices](https://github.com/SonyCSL/MMS-open-datasets/wiki/Biotic-Interaction-dataset-with-corrected-centrality-indices) |[GloBI](https://www.globalbioticinteractions.org/about)'s inter-species interaction datasets with centrality indices before and after the correction of potential reporting biases. |
 
 ***
 ## Links
