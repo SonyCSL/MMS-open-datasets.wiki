@@ -14,9 +14,11 @@ Using `interactions.tsv` above the centralities were calculated as follows.
 1. Capitalize `Source/TargetTaxonName`, and set it as `nodes`.
 2. We treat the dataset as an unweighted, undirected graph.
 3. If TaxonName is either "No name" or "Null", assign zero instead.
-4. `betweenness centrality` is calculated using using the Python library NetworkX PageRank algorithms[6].
-5. `PageRank` is calculated with Python library `NetworkX` [PageRank](https://networkx.org/documentation/networkx-2.6.2/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html#networkx.algorithms.link_analysis.pagerank_alg.pagerank) algorithms.
+4. `degree centrality` is calculated using the Python library NetworkX [Degree Centrality](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.centrality.degree_centrality.html) algorithms. 
+5. `betweenness centrality` is also calculated using the Python library NetworkX [Betweenness Centrality](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.centrality.betweenness_centrality.html) algorithms[6].
+6. `PageRank` is also calculated with Python library `NetworkX` [PageRank](https://networkx.org/documentation/networkx-2.6.2/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html#networkx.algorithms.link_analysis.pagerank_alg.pagerank) algorithms.
 
+In this study, we followed the method described in the Funabashi et al.[] to calculate the corrected values for each centrality measure. For nodes in the GloBI dataset with a TaxonRank of "Species," we calculated the theoretical centrality values through power-law fitting based on the Maximum Likelihood Estimation (MLE) and Kolmogorov-Smirnov (KS) test, and stored these values as a new column labeled "after correction" in the dataset. For details on the methodology, please refer to the paper.
 
 The versions of compiler and module used in the calculation are as follows: 
 ```  
