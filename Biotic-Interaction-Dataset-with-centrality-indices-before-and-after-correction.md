@@ -14,7 +14,7 @@ Using `interactions.tsv` above the centralities were calculated as follows.
 1. Capitalize `Source/TargetTaxonName`, and set it as `nodes`.
 2. We treat the dataset as an unweighted, undirected graph.
 3. If TaxonName is either "No name" or "Null", assign zero instead.
-4. `betweenness centrality` is calculated based on the approximate algorythm[4]. The codes are also publicly available[5].
+4. `betweenness centrality` is calculated using using the Python library NetworkX PageRank algorithms[6].
 5. `PageRank` is calculated with Python library `NetworkX` [PageRank](https://networkx.org/documentation/networkx-2.6.2/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html#networkx.algorithms.link_analysis.pagerank_alg.pagerank) algorithms.
 
 
@@ -61,3 +61,5 @@ https://www.sciencedirect.com/science/article/pii/S1574954114001125
 DOI=http://dx.doi.org/10.1145/2623330.2623626
 
 [5] https://github.com/yyoshida/KDD2014
+
+[6] A.A.Hagberg,D.A.SchultandP.J.Swart,“Exploringnetworkstructure, dynamics, and function using NetworkX,” In Proceedings of the 7th Python in Science Conference (SciPy2008), Gäel Varoquaux, Travis Vaught, and Jarrod Millman (Eds), (Pasadena, CA USA), pp. 11–15, Aug (2008)
