@@ -6,7 +6,7 @@
 
 This dataset is based on the open data provided by [GLobal Biotic Interaction](https://www.globalbioticinteractions.org/about)(GloBI) [2].  
 
-1) We added three types of centrality indices: `degree centrality`, `betweenness centrality` and `PageRank`.
+* We added three types of centrality indices: `degree centrality`, `betweenness centrality` and `PageRank`.
 
 The basic data is `interactions.tsv.gz　(stable　version)`[3] downloaded on 14/6/2023 from the link below.
 https://www.globalbioticinteractions.org/data
@@ -19,7 +19,7 @@ Using `interactions.tsv,` the centrality indices were calculated as follows.
 5. `betweenness centrality` is calculated with the Python library NetworkX [Betweenness Centrality](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.centrality.betweenness_centrality.html) algorithm[6].
 6. `PageRank` is calculated with the Python library `NetworkX` [PageRank](https://networkx.org/documentation/networkx-2.6.2/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html#networkx.algorithms.link_analysis.pagerank_alg.pagerank) algorithm.
 
-2) For the calculation of corrected values of the centralities, we used the method described in ref.[1]. For the nodes in the GloBI dataset with a TaxonRank of "Species," we calculated the theoretical centrality values through the power-law fitting based on the Maximum Likelihood Estimation (MLE) and Kolmogorov-Smirnov (KS) statistic. The corrected centrality values are stored as the new columns labeled "after correction" in the dataset.
+* For the calculation of corrected values of the centralities, we used the method described in ref.[1]. For the nodes in the GloBI dataset with a TaxonRank of "Species," we calculated the theoretical centrality values through the power-law fitting based on the Maximum Likelihood Estimation (MLE) and Kolmogorov-Smirnov (KS) statistic. The corrected centrality values are stored as the new columns labeled "after correction" in the dataset.
 
 The versions of the compiler and Python library are as follows: 
 ```  
