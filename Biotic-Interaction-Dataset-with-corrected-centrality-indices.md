@@ -6,7 +6,7 @@
 
 This dataset is based on the open data provided by [GLobal Biotic Interaction](https://www.globalbioticinteractions.org/about)(GloBI) [2].  
 
-* We added three types of centrality indices: `degree centrality`, `betweenness centrality` and `PageRank`.
+* We added three types of centrality indices: `degree centrality`(DC), `betweenness centrality`(BC), and `PageRank`(PR).
 
 The basic data is `interactions.tsv.gz　(stable　version)`[3] downloaded on 14/6/2023 from the link below.
 https://www.globalbioticinteractions.org/data
