@@ -23,17 +23,16 @@ This dataset is based on the open data provided by [GLobal Biotic Interaction](h
 
    The versions of the compiler and Python library are as follows: 
 ```  
-   g++: MinGW.org GCC Build-2 9.2.0
-   Python: 3.8.10
-   NetworkX: v2.6.3
+   Python: 3.10
+   NetworkX: 3.3
+   nx-cugraph-cu12: 24.6.1
 ```
 
 ***
 
 
 ## Download
-
-https://github-globi.s3.ap-northeast-1.amazonaws.com/interaction_with_centrality.tsv.xz
+https://github-globi.s3.ap-northeast-1.amazonaws.com/interaction_with_centrality_corrected.tsv.xz
 
 ## License
 This dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
