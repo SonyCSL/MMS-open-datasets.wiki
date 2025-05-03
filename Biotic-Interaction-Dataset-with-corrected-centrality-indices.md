@@ -32,7 +32,7 @@ This dataset is based on the open data provided by [GLobal Biotic Interaction](h
 
 
 ## Download
-https://github-globi.s3.ap-northeast-1.amazonaws.com/interaction_with_centrality_corrected.tsv.xz
+https://d38f5mdcvtp0z3.cloudfront.net/interaction_with_centrality_corrected.tsv.xz
 
 ## License
 This dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
