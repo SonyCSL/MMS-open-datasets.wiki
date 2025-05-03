@@ -29,7 +29,7 @@ NetworkX: v2.6.3
 
 ## Download
 
-https://d38f5mdcvtp0z3.cloudfront.net/interaction_with_centrality_corrected.tsv.xz
+https://d38f5mdcvtp0z3.cloudfront.net/interaction_with_centrality.tsv.xz
 
 ## License
 This dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
